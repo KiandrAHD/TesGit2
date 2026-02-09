@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<!-- Kiandra -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    Bilangan 1: <input type="text" name="bil1" id="textbox_bil1" placeholder="Masukkan bilangan 1">
+    <br>
+    Bilangan 2: <input type="text" name="bil2" id="textbox_bil2" placeholder="Masukkan bilangan 2">
+    <br>
+    Bilangan 3: <input type="text" name="bil3" id="textbox_bil3" placeholder="Masukkan bilangan 3">
+    <br>
+    Bilangan 4: <input type="text" name="bil4" id="textbox_bil4" placeholder="Masukkan bilangan 4">
+    <br>
+    <input type="button" value="transfer data" onclick="transfer()">
+    <input type="button" value="reset" onclick="reset()">
+</body>
+
+<!-- Kiandra -->
+
+<script>
+    function transfer() {
+        var bil1 = document.getElementById("textbox_bil1");
+        var bil2 = document.getElementById("textbox_bil2");
+
+        bil2.value = bil1.value;
+        bil3.value = bil3.value;
+    }
+
+    function reset() {
+        var bil1 = document.getElementById("textbox_bil1");
+        var bil2 = document.getElementById("textbox_bil2");
+
+        bil1.value = "";
+        bil2.value = "";
+    }
+</script>
+
+<!-- Kiandra -->
+
+</html>
